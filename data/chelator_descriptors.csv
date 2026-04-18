@@ -1,0 +1,21 @@
+chelator,full_name,ring_size,is_macrocyclic,donor_N,donor_O,total_donors,cavity_volume_A3,optimal_radius_A,chelator_class,notes
+EDTA,Ethylenediaminetetraacetic acid,0,0,2,4,6,2.5,0.73,Linear polyaminocarboxylate,LFER anchor reference chelator
+DTPA,Diethylenetriaminepentaacetic acid,0,0,3,5,8,4.2,0.82,Linear polyaminocarboxylate,High-denticity acyclic; broad metal scope
+NOTA,"1,4,7-Triazacyclononane-1,4,7-triacetic acid",9,1,3,3,6,7.29,0.62,Macrocyclic triazacyclononane,Preferred for Ga3+/Cu2+; 68Ga PET
+DOTA,"1,4,7,10-Tetraazacyclododecane-1,4,7,10-tetraacetic acid",12,1,4,4,8,15.29,0.87,Macrocyclic tetraazacyclododecane,Clinical gold standard; 177Lu/90Y PRRT
+macropa,2-(Carboxymethyl)amino-6-picolinic acid macrocycle,18,1,2,6,8,22.5,1.1,Large-ring macrocycle,Selective for large metals Ac3+/Ra2+/La3+
+CB-TE2A,Cross-bridged bicyclic tetraazamacrocycle diacetate,14,1,4,2,6,14.8,0.8,Bicyclic cross-bridged,High kinetic inertness; favored for Cu2+
+AAZTA,"6-amino-6-methylperhydro-1,4-diazepinetetraacetic acid",7,1,3,4,7,8.2,0.72,7-membered azepane macrocycle,Flexible macrocycle; broad metal compatibility
+HOPO,3-hydroxy-2-methyl-pyridinone hexadentate hydroxypyridinone,0,0,0,8,8,5.5,0.78,Hydroxypyridinone acyclic,All-oxygen donors; Zr4+/Fe3+ selective
+Deferox,Desferrioxamine hexadentate hydroxamate (DFO),0,0,0,6,6,4.8,0.75,Linear hydroxamate,Natural siderophore scaffold; 68Ga/89Zr PET
+PCTA,Pyridine-containing DOTA-like macrocycle triacetate,12,1,4,3,7,13.5,0.82,Pyridine-containing macrocycle,Pyridine-DOTA hybrid; fast complexation kinetics
+TRAP,"1,4,7-triazacyclononane tris-phosphinate diacetate",9,1,3,3,6,7.5,0.63,Phosphinate-substituted TACN,Ga3+ selective via phosphinate donors
+H4octapa,Octapa acyclic chelator with picolinate arms,0,0,2,6,8,5.1,0.86,Picolinate acyclic,High affinity for Lu3+/Y3+ lanthanides
+H4neunpa,9-membered TACN with picolinate-acetate arms,9,1,3,5,8,10.2,0.75,TACN-picolinate hybrid,Intermediate between NOTA and picolinate
+TACN,"1,4,7-triazacyclononane (unsubstituted)",9,1,3,0,3,7.3,0.62,Unsubstituted triazacyclononane,Simple macrocyclic scaffold; low logK
+TETA,"1,4,8,11-tetraazacyclotetradecane tetraacetate",12,1,4,4,8,16.8,0.93,14-membered tetraazacyclotetradecane,DOTA analog; larger cavity; favors Cu2+
+NODA-GA,Triazacyclononane glutaric-diacetic acid (NODAGA),9,1,3,4,7,4.56,0.58,NODAGA-type TACN derivative,Small cavity; Ga3+/small metal selective
+DATA5m,"6-amino-6-methylperhydro-1,4-diazepine triacetic acid",9,1,3,2,5,7.0,0.62,DATA-class diazepine,DATA scaffold; kinetically inert Ga3+ chelation
+THP,Tris(hydroxypyridinone) tripodal chelator,0,0,0,6,6,3.5,0.68,Tripodal hydroxypyridinone,Tripodal tris-HOPO variant; Ga3+ imaging
+CHX-DTPA,Cyclohexyl-DTPA rigidified derivative,0,0,3,5,8,4.8,0.82,Cyclic-constrained DTPA,Rigidified DTPA for improved selectivity
+DFO*,Desferrioxamine squaramide-coupled derivative (DFO-star),0,0,1,7,8,6.8,0.8,Modified hydroxamate,DFO derivative with enhanced Zr4+ affinity

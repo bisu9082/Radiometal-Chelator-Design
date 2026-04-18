@@ -1,0 +1,16 @@
+metal,symbol,charge,ionic_radius_A,coord_number,hsab_hardness_eV,edta_logK,notes
+Scandium,Sc,3,0.745,6,0.760,23.4,Hard trivalent; small radius; LOMO-CV OOD
+Bismuth,Bi,3,1.030,8,0.480,21.0,Soft trivalent; 6s2 lone pair; hemidirected
+Gallium,Ga,3,0.620,6,0.698,8.5,Small d10; kinetically labile; LOMO-CV OOD
+Indium,In,3,0.800,6,0.621,15.7,Medium trivalent; LOMO-CV OOD
+Zirconium,Zr,4,0.720,8,0.890,29.9,Tetravalent; exceptionally high logK
+Lutetium,Lu,3,0.861,8,0.748,14.0,Heavy lanthanide; 177Lu clinical theranostics
+Yttrium,Y,3,0.900,8,0.752,13.0,Pseudo-lanthanide; LOMO-CV interpolation
+Actinium,Ac,3,1.120,9,0.810,8.0,Transuranic; limited experimental data
+Lead,Pb,2,1.190,8,0.431,9.5,Divalent; 6s2 lone pair; 212Pb theranostics
+Lanthanum,La,3,1.032,9,0.791,12.1,Early lanthanide; LOMO-CV interpolation
+Copper,Cu,2,0.730,6,0.478,21.9,d9 Jahn-Teller active; 64Cu/67Cu PET/therapy
+Barium,Ba,2,1.350,8,0.667,8.6,Large divalent; low logK; OOD
+Radium,Ra,2,1.480,8,0.641,11.2,Transuranic; 223Ra therapy
+Potassium,K,1,1.380,6,0.429,2.0,Monovalent alkali; minimal chelation affinity
+Gadolinium,Gd,3,0.938,8,0.771,17.4,Central lanthanide; MRI contrast benchmark

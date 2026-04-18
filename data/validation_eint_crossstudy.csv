@@ -1,0 +1,15 @@
+metal,chelator,eint_eV,logK,logK1_source,eint_source,category,series,spearman_note
+Lu,DOTA,-4.99,25.0,deLeonRodriguez2008,Kim2026molpharm,Preferred,DOTA,Spearman rho=0.81 p=0.015 n=8 for DOTA series
+Y,DOTA,-4.00,24.9,MartellSmith2004,Kim2026molpharm,Preferred,DOTA,
+Sc,DOTA,-3.76,30.8,Pniok2014,Kim2026molpharm,Preferred,DOTA,Rank deviation: Eint rank3 vs logK1 rank1 due to size complementarity
+In,DOTA,-3.32,23.9,MartellSmith2004,Kim2026molpharm,Preferred,DOTA,
+Ga,DOTA,-3.14,21.3,Notni2010,Kim2026molpharm,Preferred,DOTA,
+Pb,DOTA,-2.66,18.5,FerrandoCliment2022,Kim2026molpharm,Moderate,DOTA,
+Cu,DOTA,-2.63,22.0,MartellSmith2004,Kim2026molpharm,Moderate,DOTA,
+Ac,DOTA,-2.45,19.2,Thiele2017,Kim2026molpharm,Moderate,DOTA,
+Cu,NOTA,-3.87,21.6,MartellSmith2004,Kim2026molpharm,Preferred,NOTA,Cross-chelator validation
+Sc,NOTA,-2.00,27.0,Pniok2014,Kim2026molpharm,Moderate,NOTA,Cross-chelator validation
+Lu,NOTA,-1.22,12.0,MartellSmith2004,Kim2026molpharm,Not_preferred,NOTA,13 logK units below DOTA-Lu; confirms size mismatch
+Y,NOTA,-0.28,11.0,MartellSmith2004,Kim2026molpharm,Not_preferred,NOTA,Cross-chelator validation
+Ga,NODA-GA,-4.76,18.5,Notni2010,Kim2026molpharm,Preferred,NODAGA,Cross-chelator validation (NODAGA series)
+In,NODA-GA,-4.23,29.2,Morgan2023,Kim2026molpharm,Preferred,NODAGA,Cross-chelator validation (NODAGA series)

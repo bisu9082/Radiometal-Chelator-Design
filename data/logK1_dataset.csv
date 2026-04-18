@@ -1,0 +1,141 @@
+entry_id,metal,chelator,logK,source_type,reference,T_C,I_M,notes
+1,Sc,DOTA,30.79,Exp,Pniok2014,25,0.1,Potentiometry
+2,Sc,NOTA,27.0,Exp,Pniok2014,25,0.1,Potentiometry
+3,Sc,DTPA,24.3,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+4,Sc,EDTA,23.4,Exp,Pniok2014,25,0.1,Potentiometry
+5,Sc,macropa,22.1,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+6,Sc,CB-TE2A,25.1,Exp,Pniok2014,25,0.1,Potentiometry
+7,Sc,AAZTA,24.1,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+8,Sc,HOPO,25.3,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+9,Sc,Deferox,23.8,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+10,Sc,PCTA,30.5,Exp,Pniok2014,25,0.1,Potentiometry
+11,Sc,TRAP,27.2,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+12,Sc,H4octapa,23.5,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+13,Bi,DOTA,30.3,Exp,Milne2015,25,0.1,Potentiometry
+14,Bi,NOTA,22.0,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+15,Bi,DTPA,35.0,Exp,Milne2015,25,0.1,Potentiometry
+16,Bi,EDTA,21.0,Exp,MartellSmith2004,25,0.1,Potentiometry
+17,Bi,macropa,24.5,Exp,Morgan2023,25,0.1,Potentiometry
+18,Bi,AAZTA,30.0,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+19,Bi,HOPO,22.2,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+20,Bi,H4octapa,34.9,Exp,Morgan2023,25,0.1,Potentiometry
+21,Bi,CHX-DTPA,27.8,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+22,Bi,PCTA,29.2,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+23,Bi,H4neunpa,21.8,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+24,Ga,NOTA,31.0,Exp,Notni2010,25,0.1,Potentiometry; highest observed logK1 in dataset for Ga
+25,Ga,DOTA,21.3,Exp,Notni2010,25,0.1,Potentiometry
+26,Ga,DTPA,25.5,Exp,MartellSmith2004,25,0.1,Potentiometry
+27,Ga,EDTA,8.5,Exp,MartellSmith2004,25,0.1,Potentiometry; anomalously low EDTA anchor for Ga
+28,Ga,macropa,17.0,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+29,Ga,AAZTA,26.7,Exp,Notni2010,25,0.1,Potentiometry
+30,Ga,TRAP,24.5,Exp,Simecek2012,25,0.1,Potentiometry
+31,Ga,Deferox,20.3,Exp,MartellSmith2004,25,0.1,Potentiometry
+32,Ga,HOPO,27.3,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+33,Ga,CB-TE2A,19.5,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+34,Ga,PCTA,30.8,Exp,Notni2010,25,0.1,Potentiometry
+35,Ga,H4octapa,21.7,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+36,Ga,H4neunpa,21.9,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+37,Ga,TACN,10.3,Exp,MartellSmith2004,25,0.1,Potentiometry
+38,Ga,TETA,20.1,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+39,Ga,CHX-DTPA,24.2,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+40,Ga,NODA-GA,18.5,Exp,Notni2010,25,0.1,Potentiometry; NODA-GA = NODAGA in main text
+41,Ga,DATA5m,21.0,Exp,Simecek2012,25,0.1,Potentiometry
+42,Ga,THP,20.5,Exp,Notni2010,25,0.1,Potentiometry
+43,In,DOTA,23.9,Exp,MartellSmith2004,25,0.1,Potentiometry
+44,In,NOTA,26.2,Exp,MartellSmith2004,25,0.1,Potentiometry
+45,In,DTPA,29.0,Exp,MartellSmith2004,25,0.1,Potentiometry
+46,In,EDTA,15.7,Exp,MartellSmith2004,25,0.1,Potentiometry
+47,In,macropa,19.2,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+48,In,AAZTA,18.0,Exp,MartellSmith2004,25,0.1,Potentiometry
+49,In,H4octapa,22.6,Exp,Morgan2023,25,0.1,Potentiometry
+50,In,CB-TE2A,19.0,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+51,In,CHX-DTPA,20.8,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+52,In,HOPO,26.0,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+53,In,PCTA,25.0,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+54,In,TRAP,25.2,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+55,In,H4neunpa,15.5,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+56,In,NODA-GA,29.2,Exp,Morgan2023,25,0.1,Potentiometry; NODA-GA = NODAGA in main text
+57,In,THP,18.2,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+58,Zr,DOTA,43.1,Exp,Blei2023,25,0.1,Potentiometry; highest logK1 in dataset
+59,Zr,DFO*,43.0,Exp,Blei2023,25,0.1,Potentiometry; Zr4+ clinical standard
+60,Lu,DOTA,25.0,Exp,deLeonRodriguez2008,25,0.1,Potentiometry; 177Lu clinical reference
+61,Lu,EDTA,14.0,Exp,MartellSmith2004,25,0.1,Potentiometry
+62,Lu,DTPA,22.4,Exp,MartellSmith2004,25,0.1,Potentiometry
+63,Lu,NOTA,12.0,Exp,MartellSmith2004,25,0.1,Potentiometry; low due to size mismatch
+64,Lu,macropa,13.8,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+65,Lu,AAZTA,22.8,Exp,Baranyai2007,25,0.1,Potentiometry
+66,Lu,HOPO,18.5,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+67,Lu,CB-TE2A,22.0,Exp,MartellSmith2004,25,0.1,Potentiometry
+68,Lu,H4octapa,19.8,Exp,Morgan2023,25,0.1,Potentiometry
+69,Lu,PCTA,25.1,Exp,MartellSmith2004,25,0.1,Potentiometry
+70,Lu,TRAP,22.4,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+71,Lu,CHX-DTPA,18.3,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+72,Lu,H4neunpa,19.6,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+73,Lu,NODA-GA,22.2,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate; NODA-GA = NODAGA
+74,Lu,TACN,22.6,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+75,Lu,TETA,22.1,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+76,Y,DOTA,24.9,Exp,MartellSmith2004,25,0.1,Potentiometry
+77,Y,EDTA,13.0,Exp,MartellSmith2004,25,0.1,Potentiometry
+78,Y,DTPA,22.1,Exp,MartellSmith2004,25,0.1,Potentiometry
+79,Y,NOTA,11.0,Exp,MartellSmith2004,25,0.1,Potentiometry; low due to size mismatch
+80,Y,macropa,12.7,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+81,Y,AAZTA,22.1,Exp,Baranyai2007,25,0.1,Potentiometry
+82,Y,HOPO,17.7,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+83,Y,CB-TE2A,21.3,Exp,MartellSmith2004,25,0.1,Potentiometry
+84,Y,H4octapa,18.1,Exp,Morgan2023,25,0.1,Potentiometry
+85,Y,PCTA,24.7,Exp,MartellSmith2004,25,0.1,Potentiometry
+86,Y,TRAP,22.3,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+87,Y,CHX-DTPA,17.5,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+88,Y,H4neunpa,13.2,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+89,Y,NODA-GA,22.0,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate; NODA-GA = NODAGA
+90,Y,TACN,11.2,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+91,Y,TETA,21.5,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+92,Y,DATA5m,14.5,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+93,Ac,DOTA,19.2,Exp,Thiele2017,25,0.1,Potentiometry; limited data for transuranic
+94,Ac,EDTA,8.0,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+95,Ac,DTPA,17.6,Exp,Thiele2017,25,0.1,Potentiometry
+96,Ac,macropa,15.5,Exp,Morgan2023,25,0.1,Potentiometry
+97,Ac,AAZTA,18.9,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+98,Ac,H4octapa,16.2,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+99,Ac,HOPO,15.3,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+100,Ac,H4neunpa,19.5,Exp,Thiele2017,25,0.1,Potentiometry
+101,Pb,macropa,19.0,Exp,Morgan2023,25,0.1,Potentiometry; 212Pb theranostics candidate
+102,Pb,EDTA,9.5,Exp,MartellSmith2004,25,0.1,Potentiometry
+103,Pb,DTPA,18.9,Exp,MartellSmith2004,25,0.1,Potentiometry
+104,Pb,DOTA,18.5,Exp,FerrandoCliment2022,25,0.1,Potentiometry
+105,Pb,NOTA,19.2,Exp,MartellSmith2004,25,0.1,Potentiometry
+106,Pb,AAZTA,10.1,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+107,Pb,H4octapa,18.3,Exp,Morgan2023,25,0.1,Potentiometry
+108,Pb,H4neunpa,18.0,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+109,La,DOTA,21.0,Exp,MartellSmith2004,25,0.1,Potentiometry
+110,La,EDTA,12.1,Exp,MartellSmith2004,25,0.1,Potentiometry
+111,La,DTPA,19.5,Exp,MartellSmith2004,25,0.1,Potentiometry
+112,La,macropa,11.3,Exp,Morgan2023,25,0.1,Potentiometry
+113,La,NOTA,20.3,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+114,La,AAZTA,12.3,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+115,La,HOPO,15.5,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+116,La,H4octapa,12.1,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+117,La,PCTA,19.3,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+118,Cu,DOTA,22.0,Exp,MartellSmith2004,25,0.1,Potentiometry
+119,Cu,NOTA,21.6,Exp,MartellSmith2004,25,0.1,Potentiometry
+120,Cu,DTPA,21.4,Exp,MartellSmith2004,25,0.1,Potentiometry
+121,Cu,EDTA,21.9,Exp,MartellSmith2004,25,0.1,Potentiometry
+122,Cu,CB-TE2A,17.8,Exp,MartellSmith2004,25,0.1,Potentiometry
+123,Cu,AAZTA,16.4,Exp,MartellSmith2004,25,0.1,Potentiometry
+124,Cu,H4octapa,18.8,Exp,Morgan2023,25,0.1,Potentiometry
+125,Cu,TETA,22.3,Exp,MartellSmith2004,25,0.1,Potentiometry
+126,Cu,TRAP,21.8,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+127,Cu,macropa,21.6,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+128,Cu,HOPO,18.9,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+129,Cu,TACN,18.7,Exp,MartellSmith2004,25,0.1,Potentiometry
+130,Cu,CHX-DTPA,17.5,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+131,Cu,PCTA,17.2,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+132,Ba,macropa,12.7,Exp,Blei2023,25,0.1,Potentiometry
+133,Ba,DOTA,8.2,Exp,Blei2023,25,0.1,Potentiometry
+134,Ba,EDTA,8.6,Exp,MartellSmith2004,25,0.1,Potentiometry
+135,Ba,DTPA,8.4,Exp,MartellSmith2004,25,0.1,Potentiometry
+136,Ra,DOTA,9.5,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate; Ra2+ data scarce
+137,Ra,macropa,11.3,Exp,Blei2023,25,0.1,Potentiometry; 223Ra chelation benchmark
+138,Ra,EDTA,11.2,Est,MartellSmith2004+Hancock1989,25,0.1,LFER estimate
+139,K,EDTA,2.0,Exp,MartellSmith2004,25,0.1,Potentiometry; lowest logK1 in dataset
+140,Gd,DOTA,24.7,Exp,MartellSmith2004,25,0.1,Potentiometry; Gd-DOTA MRI contrast agent reference

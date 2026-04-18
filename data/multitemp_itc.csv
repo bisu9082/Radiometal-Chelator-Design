@@ -1,0 +1,13 @@
+entry_id,metal,chelator,logK_25C,dH_kJ_mol,dS_J_mol_K,T_C,I_M,reference,technique,notes
+1,Lu,DOTA,25.0,-15.2,79.3,25,0.1,deLeonRodriguez2008,ITC,177Lu-DOTA clinical reference pair
+2,Ga,NOTA,31.0,-21.9,114.2,25,0.1,Notni2010,ITC,Highest DeltaH magnitude in dataset
+3,Pb,macropa,19.0,-18.4,68.5,25,0.1,Blei2023,ITC,212Pb macropa thermodynamics
+4,Y,DTPA,22.1,-12.9,93.7,25,0.1,MartellSmith2004,ITC,ITC benchmark
+5,Y,DOTA,24.9,-14.8,96.4,25,0.1,MartellSmith2004,ITC,DeltaS>0 confirms macrocyclic effect
+6,Ga,DOTA,21.3,-22.3,72.9,25,0.1,Notni2010,ITC,High DeltaH reflects Ga3+ charge density
+7,Ba,macropa,12.7,-8.2,52.1,25,0.1,Blei2023,ITC,Large-ring macrocycle with Ba2+
+8,La,macropa,11.3,-11.5,42.3,25,0.1,Blei2023,ITC,La3+ with large macrocycle
+9,Lu,DTPA,22.4,-13.1,48.2,25,0.1,MartellSmith2004,ITC,Linear chelator comparison
+10,Lu,EDTA,14.0,-11.5,82.7,25,0.1,MartellSmith2004,ITC,LFER anchor pair with ITC data
+11,Cu,DOTA,22.0,-19.5,73.1,25,0.1,MartellSmith2004,ITC,64Cu/67Cu clinical pair
+12,Cu,NOTA,21.6,-18.9,70.8,25,0.1,MartellSmith2004,ITC,Preferred Cu2+ chelator

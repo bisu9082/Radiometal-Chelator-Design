@@ -1,0 +1,21 @@
+# Core scientific computing
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=2.0.0
+
+# Machine learning
+scikit-learn>=1.3.0
+xgboost>=1.7.0
+
+# SHAP interpretability (TreeExplainer for GBM)
+shap>=0.43.0
+
+# Deep learning (VH-NN, A4 model)
+torch>=2.0.0          # PyTorch; CPU-only sufficient for VH-NN training
+
+# Visualization
+matplotlib>=3.7.0
+
+# Optional: Jupyter for exploratory analysis
+# jupyter>=1.0.0
+# ipykernel>=6.0.0

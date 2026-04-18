@@ -1,0 +1,23 @@
+metal,chelator,eint_eV,functional,basis_set,solvation,software,source,category,notes
+Lu,DOTA,-4.99,TPSSh,def2-TZVP,CPCM(water),ORCA5.0.3,Kim2026molpharm,Preferred,From Kim et al. Mol. Pharmaceutics 2026
+Y,DOTA,-4.00,TPSSh,def2-TZVP,CPCM(water),ORCA5.0.3,Kim2026molpharm,Preferred,From Kim et al. Mol. Pharmaceutics 2026
+Sc,DOTA,-3.76,TPSSh,def2-TZVP,CPCM(water),ORCA5.0.3,Kim2026molpharm,Preferred,From Kim et al. Mol. Pharmaceutics 2026
+In,DOTA,-3.32,TPSSh,def2-TZVP,CPCM(water),ORCA5.0.3,Kim2026molpharm,Preferred,From Kim et al. Mol. Pharmaceutics 2026
+Ga,DOTA,-3.14,TPSSh,def2-TZVP,CPCM(water),ORCA5.0.3,Kim2026molpharm,Preferred,From Kim et al. Mol. Pharmaceutics 2026
+Pb,DOTA,-2.66,TPSSh,def2-TZVP,CPCM(water),ORCA5.0.3,Kim2026molpharm,Moderate,From Kim et al. Mol. Pharmaceutics 2026
+Cu,DOTA,-2.63,TPSSh,def2-TZVP,CPCM(water),ORCA5.0.3,Kim2026molpharm,Moderate,From Kim et al. Mol. Pharmaceutics 2026
+Ac,DOTA,-2.45,TPSSh,def2-TZVP,CPCM(water),ORCA5.0.3,Kim2026molpharm,Moderate,From Kim et al. Mol. Pharmaceutics 2026
+Cu,NOTA,-3.87,TPSSh,def2-TZVP,CPCM(water),ORCA5.0.3,Kim2026molpharm,Preferred,From Kim et al. Mol. Pharmaceutics 2026; cross-chelator validation
+Sc,NOTA,-2.00,TPSSh,def2-TZVP,CPCM(water),ORCA5.0.3,Kim2026molpharm,Moderate,From Kim et al. Mol. Pharmaceutics 2026; cross-chelator validation
+Lu,NOTA,-1.22,TPSSh,def2-TZVP,CPCM(water),ORCA5.0.3,Kim2026molpharm,Not_preferred,From Kim et al. Mol. Pharmaceutics 2026; explains low logK1=12.0
+Y,NOTA,-0.28,TPSSh,def2-TZVP,CPCM(water),ORCA5.0.3,Kim2026molpharm,Not_preferred,From Kim et al. Mol. Pharmaceutics 2026; explains low logK1=11.0
+Ga,NODA-GA,-4.76,TPSSh,def2-TZVP,CPCM(water),ORCA5.0.3,Kim2026molpharm,Preferred,NODAGA series; strong Ga3+ affinity despite lower logK1
+In,NODA-GA,-4.23,TPSSh,def2-TZVP,CPCM(water),ORCA5.0.3,Kim2026molpharm,Preferred,NODAGA series; high logK1=29.2 confirmed
+Ga,TETA,-4.32,TPSSh,def2-TZVP,CPCM(water),ORCA5.0.3,Kim2026molpharm,Preferred,Additional validation pair from Kim et al.
+Lu,DOTA,-4.88,B3LYP-D3BJ,def2-TZVP,CPCM(water),ORCA5.0,ThisWork,Preferred,B3LYP-D3(BJ) recalculation; cross-functional consistency check
+Y,DOTA,-3.91,B3LYP-D3BJ,def2-TZVP,CPCM(water),ORCA5.0,ThisWork,Preferred,B3LYP-D3(BJ) recalculation
+Sc,DOTA,-3.68,B3LYP-D3BJ,def2-TZVP,CPCM(water),ORCA5.0,ThisWork,Preferred,B3LYP-D3(BJ) recalculation
+Ga,NOTA,-5.02,B3LYP-D3BJ,def2-TZVP,CPCM(water),ORCA5.0,ThisWork,Preferred,B3LYP-D3(BJ) primary calculation; Ga3+/NOTA selectivity
+Cu,NOTA,-3.79,B3LYP-D3BJ,def2-TZVP,CPCM(water),ORCA5.0,ThisWork,Preferred,B3LYP-D3(BJ) calculation
+In,NOTA,-2.89,B3LYP-D3BJ,def2-TZVP,CPCM(water),ORCA5.0,ThisWork,Moderate,B3LYP-D3(BJ) calculation
+Lu,NOTA,-1.18,B3LYP-D3BJ,def2-TZVP,CPCM(water),ORCA5.0,ThisWork,Not_preferred,B3LYP-D3(BJ) calculation; confirms not_preferred classification

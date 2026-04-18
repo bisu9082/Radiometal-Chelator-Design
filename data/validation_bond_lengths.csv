@@ -1,0 +1,7 @@
+metal,complex,bond_type,exp_A,dft_A,delta_A,functional,basis_set,source,notes
+Ga,DOTA-Ga,M-N,2.11,2.15,0.04,TPSSh,def2-TZVP,Kim2026molpharm,6-coordinate Ga3+; DFT overestimates slightly
+Ga,DOTA-Ga,M-O,1.93,1.94,0.01,TPSSh,def2-TZVP,Kim2026molpharm,Short Ga-O bond reflects high charge density
+Lu,DOTA-Lu,M-N,2.61,2.57,0.04,TPSSh,def2-TZVP,Kim2026molpharm,8-coordinate Lu3+; DFT underestimates slightly
+Lu,DOTA-Lu,M-O,2.28,2.25,0.03,TPSSh,def2-TZVP,Kim2026molpharm,Longer bonds reflect Lu3+ large radius
+Y,DOTA-Y,M-N,2.65,2.60,0.05,TPSSh,def2-TZVP,Kim2026molpharm,8-coordinate Y3+; largest deviation in dataset
+Y,DOTA-Y,M-O,2.32,2.30,0.02,TPSSh,def2-TZVP,Kim2026molpharm,Y3+ similar radius to Lu3+
